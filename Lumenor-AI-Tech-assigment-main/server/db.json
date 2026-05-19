@@ -1,0 +1,358 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "user@example.com",
+      "password": "$2a$10$zGMVLE2dMZ6Ry399akhkbOwgxnou2pvw.GLNuZirUIavQsLJE1wWa",
+      "name": "Regular User",
+      "phone": "1234567890",
+      "address": "123 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "pincode": "10001",
+      "created_at": "2026-05-18T14:36:59.082Z",
+      "updated_at": "2026-05-18T14:36:59.083Z"
+    },
+    {
+      "id": 2,
+      "email": "jane@example.com",
+      "password": "$2a$10$B53nldOBaLwVVSWHBtJ9rOCRsHSvhGChjMwJR2f5q80LE550OE9te",
+      "name": "Jane Doe",
+      "phone": "9876543210",
+      "address": "",
+      "city": "",
+      "state": "",
+      "pincode": "",
+      "created_at": "2026-05-18T14:41:46.781Z",
+      "updated_at": "2026-05-18T14:41:46.781Z"
+    },
+    {
+      "id": 3,
+      "email": "govadalikhith5@gmail.com",
+      "password": "$2a$10$IzT02yKZaf8kl5gBO5v6vOEk9rDLcak3OUT9L08tcSE9HIhaIN2Xi",
+      "name": "GovadaLikhith",
+      "phone": "7416798871",
+      "address": "",
+      "city": "",
+      "state": "",
+      "pincode": "",
+      "created_at": "2026-05-18T14:42:32.271Z",
+      "updated_at": "2026-05-18T14:42:32.271Z"
+    },
+    {
+      "id": 4,
+      "email": "govadalikhith56@gmail.com",
+      "password": "$2a$10$1FjCrvjturXFz.Zo2TpN/emqtQNK7mj6oRFuKbN5u.dkOJ5kZvw7q",
+      "name": "GovadaLikhith",
+      "phone": "7416798871",
+      "address": "",
+      "city": "",
+      "state": "",
+      "pincode": "",
+      "created_at": "2026-05-18T14:56:57.850Z",
+      "updated_at": "2026-05-18T14:56:57.850Z"
+    },
+    {
+      "id": 5,
+      "email": "bhaskar1@gmail.com",
+      "password": "$2a$10$h0p/9bC95jv/07zm5JfSDObFq84VS1UPquItRVdBn5MnMDRXXKQJK",
+      "name": "MUDAVATH BHASKAR",
+      "phone": "0994886778",
+      "address": "",
+      "city": "",
+      "state": "",
+      "pincode": "",
+      "created_at": "2026-05-18T16:00:02.829Z",
+      "updated_at": "2026-05-18T16:00:02.829Z"
+    },
+    {
+      "id": 6,
+      "email": "sravya@gmail.com",
+      "password": "$2a$10$HC9VomcfOcssMjhV.GPdb.Hj4gSzaZVTohagRDzAGeH3dCxwkQ1BS",
+      "name": "sravya",
+      "phone": "08179985639",
+      "address": "",
+      "city": "",
+      "state": "",
+      "pincode": "",
+      "created_at": "2026-05-18T16:08:47.905Z",
+      "updated_at": "2026-05-18T16:08:47.905Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "email": "admin@ecommerce.com",
+      "password": "$2a$10$zGMVLE2dMZ6Ry399akhkbOt3f5VztwpgKgfTwqOquEgEHWe2OzRfW",
+      "name": "Admin User",
+      "role": "admin",
+      "created_at": "2026-05-18T14:36:59.146Z",
+      "updated_at": "2026-05-18T14:36:59.146Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronic devices and gadgets"
+    },
+    {
+      "id": 2,
+      "name": "Fashion",
+      "description": "Clothing and accessories"
+    },
+    {
+      "id": 3,
+      "name": "Home & Garden",
+      "description": "Home decor and garden supplies"
+    },
+    {
+      "id": 4,
+      "name": "Sports",
+      "description": "Sports and outdoor equipment"
+    },
+    {
+      "id": 5,
+      "name": "Books",
+      "description": "Books and educational materials"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Ultra Wireless Headphones",
+      "description": "Premium active noise cancelling over-ear headphones with 40-hour battery life.",
+      "price": 199.99,
+      "category_id": 1,
+      "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.8,
+      "stock": 48,
+      "featured": 1,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 2,
+      "name": "Sleek Smartwatch V2",
+      "description": "Track your health, receive notifications, and look stylish with our next-gen smartwatch.",
+      "price": 249.99,
+      "category_id": 1,
+      "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.5,
+      "stock": 34,
+      "featured": 1,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 3,
+      "name": "Classic Leather Boots",
+      "description": "Handcrafted durable full-grain leather boots designed for extreme comfort and style.",
+      "price": 149.5,
+      "category_id": 2,
+      "image_url": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.6,
+      "stock": 10,
+      "featured": 0,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 4,
+      "name": "Ergonomic Office Chair",
+      "description": "High-back desk chair with fully adjustable armrests, lumbar support, and breathable mesh.",
+      "price": 289,
+      "category_id": 3,
+      "image_url": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.7,
+      "stock": 14,
+      "featured": 1,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 5,
+      "name": "Elite Training Running Shoes",
+      "description": "Lightweight responsive running sneakers built for peak physical performance.",
+      "price": 120,
+      "category_id": 4,
+      "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.9,
+      "stock": 40,
+      "featured": 0,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 6,
+      "name": "Gourmet Drip Coffee Maker",
+      "description": "Programmable 12-cup coffee brewer with temperature control and strength selector.",
+      "price": 89.99,
+      "category_id": 3,
+      "image_url": "https://images.unsplash.com/photo-1517256064527-09c53b2d0c6b?w=500&auto=format&fit=crop&q=60",
+      "rating": 4.4,
+      "stock": 24,
+      "featured": 0,
+      "created_at": "2026-05-18T14:36:59.146Z"
+    },
+    {
+      "id": 7,
+      "name": "Pro ANC Wireless Earbuds",
+      "description": "Active noise cancelling wireless earbuds with premium high-fidelity acoustics and touch controls.",
+      "price": 7999,
+      "category_id": 1,
+      "image_url": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop",
+      "rating": 0,
+      "stock": 15,
+      "featured": 0,
+      "created_at": "2026-05-18T15:31:11.173Z"
+    }
+  ],
+  "cart_items": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "product_id": 1,
+      "quantity": 1
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "product_id": 2,
+      "quantity": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "total_amount": 399.98,
+      "shipping_address": "Jane Doe\nPhone: 9876543210\n123 Luxury Avenue, Apt 4B\nMetropolis, Maharashtra - 400001",
+      "payment_method": "cod",
+      "status": "confirmed",
+      "created_at": "2026-05-18T14:54:14.788Z",
+      "updated_at": "2026-05-18T15:05:50.365Z"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "total_amount": 1126.49,
+      "shipping_address": "Jane Doe\nPhone: 1234567890\nCCJG+6RF\nKrishna Nagar, Yousufguda\nHyderabad, Telangana - 500045",
+      "payment_method": "cod",
+      "status": "confirmed",
+      "created_at": "2026-05-18T15:14:07.224Z",
+      "updated_at": "2026-05-18T15:16:07.974Z"
+    },
+    {
+      "id": 3,
+      "user_id": 4,
+      "total_amount": 149.5,
+      "shipping_address": "Jane Doe\nPhone: 7416798899\nCCJG+6RF\nKrishna Nagar, Yousufguda\nHyderabad, Telangana - 500045",
+      "payment_method": "card",
+      "status": "confirmed",
+      "created_at": "2026-05-18T15:17:40.989Z",
+      "updated_at": "2026-05-18T15:17:56.569Z"
+    },
+    {
+      "id": 4,
+      "user_id": 3,
+      "total_amount": 149.5,
+      "shipping_address": "Jane Doe\nPhone: 9876543210\nCCJG+6RF\nKrishna Nagar, Yousufguda\nHyderabad, Telangana - 500045",
+      "payment_method": "cod",
+      "status": "confirmed",
+      "created_at": "2026-05-18T15:27:20.140Z",
+      "updated_at": "2026-05-18T15:32:22.981Z"
+    },
+    {
+      "id": 5,
+      "user_id": 3,
+      "total_amount": 249.99,
+      "shipping_address": "Jane Doe\nPhone: 9640203592\nCCJG+6RF\nKrishna Nagar, Yousufguda\nHyderabad, Telangana - 500045",
+      "payment_method": "cod",
+      "status": "confirmed",
+      "created_at": "2026-05-18T15:53:06.823Z",
+      "updated_at": "2026-05-18T15:54:00.605Z"
+    },
+    {
+      "id": 6,
+      "user_id": 5,
+      "total_amount": 149.5,
+      "shipping_address": "bhaskar\nPhone: 07416798871\nsri krishna nagar yusufguda hyderabad\nSRI KRISHNA NAGAR YUSUFGUDA, TELANGANA - 500045",
+      "payment_method": "cod",
+      "status": "pending",
+      "created_at": "2026-05-18T16:00:40.764Z",
+      "updated_at": "2026-05-18T16:00:40.764Z"
+    },
+    {
+      "id": 7,
+      "user_id": 6,
+      "total_amount": 299,
+      "shipping_address": "govada anitha\nPhone: 09640203592\n8-3-231/A/267 near sri sai ram high school sri krishna nagar yusufguda\nYousufguda, TELANGANA - 500045",
+      "payment_method": "cod",
+      "status": "pending",
+      "created_at": "2026-05-18T16:11:26.192Z",
+      "updated_at": "2026-05-18T16:11:26.192Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "price": 199.99
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "product_id": 6,
+      "quantity": 1,
+      "price": 89.99
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "product_id": 3,
+      "quantity": 5,
+      "price": 149.5
+    },
+    {
+      "id": 4,
+      "order_id": 2,
+      "product_id": 4,
+      "quantity": 1,
+      "price": 289
+    },
+    {
+      "id": 5,
+      "order_id": 3,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 149.5
+    },
+    {
+      "id": 6,
+      "order_id": 4,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 149.5
+    },
+    {
+      "id": 7,
+      "order_id": 5,
+      "product_id": 2,
+      "quantity": 1,
+      "price": 249.99
+    },
+    {
+      "id": 8,
+      "order_id": 6,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 149.5
+    },
+    {
+      "id": 9,
+      "order_id": 7,
+      "product_id": 3,
+      "quantity": 2,
+      "price": 149.5
+    }
+  ],
+  "reviews": []
+}
